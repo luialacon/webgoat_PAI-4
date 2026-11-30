@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Descargar código fuente (historial completo para secretos)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -113,7 +113,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Descargar código fuente
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Descargar y cargar imagen Docker de WebGoat
         uses: actions/download-artifact@v4
